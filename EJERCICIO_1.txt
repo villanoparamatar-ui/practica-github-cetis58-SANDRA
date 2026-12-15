@@ -1,0 +1,5 @@
+Nombre: Lorenzano Evangelista Sandra
+Grupo: 5EM
+Especialidad: Programación
+
+Importancia de GitHub: GitHub es una plataforma muy importante porque nos permite guardar nuestros códigos y proyectos en la nube de forma segura, llevar un historial de los cambios que hacemos y trabajar en equipo con otras personas sin borrar o perder el trabajo de los demás.
